@@ -1,0 +1,9 @@
+{
+  "description": "js-regolith-filter",
+  "filters": [
+    {
+      "runWith": "nodejs",
+      "script": "./index.js"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "license": "MIT",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "cd ./js-regolith-filter/test && regolith run"
+  },
+  "dependencies": {
+    "jsonc-parser": "^3.3.1"
+  }
+}

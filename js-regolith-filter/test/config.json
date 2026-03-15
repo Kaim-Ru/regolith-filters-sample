@@ -1,0 +1,35 @@
+{
+  "$schema": "./config.schema.json",
+  "author": "developer",
+  "name": "debug",
+  "packs": {
+    "behaviorPack": "./packs/BP",
+    "resourcePack": "./packs/RP"
+  },
+  "regolith": {
+    "dataPath": "./packs/data",
+    "filterDefinitions": {
+      "filterTester": {
+        "runWith": "nodejs",
+        "script": "../index.js",
+        "requirements": "./filters"
+      }
+    },
+    "formatVersion": "1.7.0",
+    "profiles": {
+      "default": {
+        "export": {
+          "target": "local"
+        },
+        "filters": [
+          {
+            "filter": "filterTester",
+            "settings": {
+              "foo": true
+            }
+          }
+        ]
+      }
+    }
+  }
+}
