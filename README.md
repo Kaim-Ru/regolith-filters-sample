@@ -7,7 +7,7 @@
 [Regolith](https://regolith-docs.readthedocs.io/en/latest/introduction/introduction/)とはアドオンのコンパイラーです。<br/>
 フィルター(≒コンパイラー)を使ってアドオンに新しい記法を追加したりできます。<br/>
 JavaScript,Deno,Python,Java,Nim,Shell,.NETなど、様々な言語でフィルターを書いて、Regolithに実行させることができます。<br/>
-レゴリスを使ったプロジェクトのサンプルを探している場合は[こっち](https://example.com)を見てください。
+レゴリスを使ったプロジェクトのサンプルを探している場合は[こっち](https://github.com/Kaim-Ru/regolith-addon)を見てください。
 
 ## 使い方
 
